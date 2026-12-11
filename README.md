@@ -75,7 +75,7 @@ Users can record and monitor:
 | Web application      | React.js                            |
 | Mobile application   | React Native                        |
 | Programming language | JavaScript                          |
-| UI styling           | Tailwind CSS                        |
+| UI styling           | CSS3 (Flexbox, Grid)                       |
 | Version control      | Git and GitHub                      |
 | Deployment           | Vercel                              |
 
